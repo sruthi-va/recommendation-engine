@@ -25,12 +25,3 @@ This project demonstrates a hybrid recommendation system using:
 pip install pandas numpy scikit-learn
 python recommendation_engine.py
 ```
-
-## Resume Impact
-This project is designed to showcase:
-- Machine Learning Engineering
-- Recommendation Systems
-- Data Pipelines
-- Feature Engineering
-- Ranking Algorithms
-- Data Analytics
