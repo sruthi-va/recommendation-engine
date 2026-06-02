@@ -4,9 +4,9 @@ from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
 from sklearn.decomposition import TruncatedSVD
 
-# -----------------------------
+# ------------------------------
 # Sample User Interaction Data
-# -----------------------------
+# ------------------------------
 interactions = pd.DataFrame({
     "user_id": [1,1,1,2,2,3,3,4,4,5],
     "content_id": [101,102,103,101,104,102,105,101,105,103],
